@@ -1,0 +1,8 @@
+
+flask
+ultralytics
+torch
+torchvision
+pillow
+gunicorn
+huggingface_hub

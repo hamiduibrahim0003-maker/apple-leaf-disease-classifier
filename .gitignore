@@ -1,0 +1,14 @@
+
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.DS_Store
+
+# Keep trained model out of GitHub
+models/best.pt
+*.pt
+
+# Ignore uploaded images
+static/uploads/*
